@@ -1,0 +1,25 @@
+<lint-module
+    format="1"
+    dir="/home/zeeshan/AndroidStudioProjects/fin3/app"
+    name=":app"
+    type="APP"
+    maven="FinancialGoalSimulator:app:"
+    agpVersion="8.0.2"
+    buildFolder="build"
+    bootClassPath="/mnt/NewVolume/Android/Sdk/platforms/android-34/android.jar:/mnt/NewVolume/Android/Sdk/build-tools/30.0.3/core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      disable="NewApi"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true">
+    <severities>
+      <severity
+        id="NewApi"
+        severity="IGNORE" />
+    </severities>
+  </lintOptions>
+  <variant name="debug"/>
+</lint-module>

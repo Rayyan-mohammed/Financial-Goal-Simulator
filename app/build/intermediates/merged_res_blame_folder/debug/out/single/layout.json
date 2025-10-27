@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.example.financialgoalsimulator.app-mergeDebugResources-52:/layout/activity_login.xml",
+        "source": "com.example.financialgoalsimulator.app-main-55:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-mergeDebugResources-52:/layout/item_goal.xml",
+        "source": "com.example.financialgoalsimulator.app-main-55:/layout/item_goal.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-mergeDebugResources-52:/layout/activity_main.xml",
+        "source": "com.example.financialgoalsimulator.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-mergeDebugResources-52:/layout/activity_backup_settings.xml",
+        "source": "com.example.financialgoalsimulator.app-main-55:/layout/activity_backup_settings.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-mergeDebugResources-52:/layout/activity_goal_detail.xml",
+        "source": "com.example.financialgoalsimulator.app-main-55:/layout/activity_goal_detail.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-mergeDebugResources-52:/layout/activity_financial_dashboard.xml",
+        "source": "com.example.financialgoalsimulator.app-main-55:/layout/activity_financial_dashboard.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-mergeDebugResources-52:/layout/activity_create_goal.xml",
+        "source": "com.example.financialgoalsimulator.app-main-55:/layout/activity_create_goal.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-mergeDebugResources-52:/layout/activity_signup.xml",
+        "source": "com.example.financialgoalsimulator.app-main-55:/layout/activity_signup.xml"
+    }
+]

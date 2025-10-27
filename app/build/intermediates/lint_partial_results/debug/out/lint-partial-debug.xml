@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.0.2" type="partial_results">
+    <map id="UnusedResources">
+        <location id="R.color.warning_orange_container"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="41"
+            column="12"
+            startOffset="1765"
+            endLine="41"
+            endColumn="43"
+            endOffset="1796"/>
+        <location id="R.color.md_theme_on_tertiary"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="15"
+            column="12"
+            startOffset="635"
+            endLine="15"
+            endColumn="39"
+            endOffset="662"/>
+        <location id="R.color.md_theme_tertiary_container"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="16"
+            column="12"
+            startOffset="690"
+            endLine="16"
+            endColumn="46"
+            endOffset="724"/>
+        <location id="R.color.success_green_container"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="37"
+            column="12"
+            startOffset="1606"
+            endLine="37"
+            endColumn="42"
+            endOffset="1636"/>
+        <entry
+            name="model"
+            string="attr[colorPrimary(R),textAppearanceTitleMedium(R),colorOutlineVariant(R),colorSurfaceVariant(R),colorSurface(R),actionBarSize(R),textAppearanceHeadlineSmall(R),textAppearanceBodyMedium(R),colorOnSurface(R),textAppearanceBodySmall(R),textAppearanceTitleLarge(R),colorPrimaryContainer(R),colorSecondaryContainer(R),textAppearanceBodyLarge(R),colorOnPrimary(R),colorOnSurfaceVariant(R),colorOnPrimaryContainer(R),colorOnSecondaryContainer(R)],color[md_theme_tertiary_container(D),md_theme_surface(U),md_theme_on_surface(U),md_theme_primary(U),md_theme_primary_container(U),md_theme_secondary_container(U),md_theme_on_primary(U),md_theme_on_tertiary(D),md_theme_on_error_container(U),md_theme_on_background(U),md_theme_on_surface_variant(U),md_theme_secondary(U),md_theme_outline_variant(U),success_green_container(D),md_theme_background(U),md_theme_surface_variant(U),md_theme_on_secondary(U),md_theme_on_primary_container(U),md_theme_outline(U),warning_orange_container(D),md_theme_error_container(U),success_green(U),md_theme_tertiary(U),md_theme_on_tertiary_container(D),md_theme_on_secondary_container(U),md_theme_on_error(U),md_theme_error(U),warning_orange(U)],drawable[ic_calendar_month_24(U),ic_import_export_24(U),ic_restore_24(U),ic_phone_android_24(U),ic_savings_24(U),ic_cloud_24(U),ic_trending_up_24(U),ic_preview_24(U),ic_calculate_24(U),ic_info_24(U),ic_date_range_24(U),ic_percent_24(U),ic_analytics_24(U),ic_launcher_background_1(R),ic_launcher_legacy(D),ic_arrow_back_24(U),ic_add_24(U),ic_check_24(U),ic_download_24(U),ic_backup_24(U),ic_dashboard_24(U),ic_person_24(U),ic_chart_24(U),ic_logout_24(U),ic_upload_24(U),ic_goal_24(U),ic_launcher_foreground(U),ic_check_circle_24(U),ic_currency_rupee_24(U),ic_launcher_background(U),ic_pie_chart_24(U)],id[btnGoSignup(U),tvDataUsage(U),chartGoalsOverview(U),tvEmergencyFund(U),tvWelcome(U),tvDashboardSummary(U),btnImportData(U),tvSummary(U),tvTitle(U),btnCreate(U),cardRetirement(U),etPassword(U),etInterestRate(U),tvRetirementPlan(U),cardDataManagement(U),etGoalCost(U),btnLog(U),etMonthlySaving(U),chartAssetAllocation(U),rvGoals(U),btnLogout(D),layoutEmptyState(U),cardInsights(U),tvAppVersion(U),chartMonthlyProgress(U),cardLocalBackup(U),etActualSaved(U),tvEmiResult(D),action_dashboard(U),action_logout(U),etStartDate(U),tvBackupStatus(U),tvSub(U),btnCloudSync(U),tvLastBackupTime(U),cardCloudSync(U),progressChart(U),tvProgress(U),btnCreateBackup(U),etMaxEmi(U),etGoalName(U),ivStatus(U),btnExportData(U),btnSignup(U),progressBar(U),action_backup(U),progressGoal(U),distributionChart(U),tvAdvancedInsights(U),tvPreview(U),tvTaxSavings(U),etEmail(U),cardPreview(U),toolbar(U),btnLogin(U),cardTaxSavings(U),etDownPayment(U),btnCalcEmi(U),btnRestoreBackup(U),cardEmiResult(D),etDisplayName(U),tvAssetAllocation(U),cardEmergencyFund(U),btnCreateGoal(U),action_profile(U)],layout[item_goal(U),activity_create_goal(U),activity_signup(U),activity_backup_settings(U),activity_login(U),activity_main(U),activity_goal_detail(U),activity_financial_dashboard(U)],menu[main_menu(U)],mipmap[ic_launcher_round(U),ic_launcher(U)],string[app_name(U),appbar_scrolling_view_behavior(R)],style[Widget_Material3_Button_TonalButton(R),Widget_Material3_Button(R),Widget_Material3_Button_TextButton(R),Theme_Material3_DayNight_NoActionBar(R),Widget_Material3_TextInputLayout_OutlinedBox(R),Widget_Material3_Button_OutlinedButton(R),AppTheme(U)];2f^8,30^8,31^8,33^8,34^8,37^8,3a^8,40^8,41^8,42^8,46^8,4b^3b,4c^8,8e^0^2^b^47^10^d^8^9^f^3^49,8f^4^5^3d^9a^b^47^10^6^7^9f^4a^32^2e^38^2^35^1^0^3f^9c,90^8,91^4^5^3d^9a^b^41^10^6^7^2^37^1^0^d^8^f^31^9c^30^a0^2f^46^40^33^9b,92^8^9d,93^4^5^96^9a^0^43^6^7^f^a^8^8e^47^3e^e,94^4^5^3d^9a^47^a^0^7^8^2^44^1^3a^32^4a^9f^3f^9c^36^9^f^39^a0^c^11,95^4^5^3d^9a^b^3a^10^6^7^2^42^1^0^4c^34,96^42^41^43^45,97^4b^48,98^4b^48,a1^9e^15^18^16^23^1d^22^17^2a^13^14^21^1c^20^1b^2c^2b^26^1a^24^1e;;;"/>
+        <location id="R.drawable.ic_launcher_legacy"
+            file="${:app*debug*sourceProvider*0*resDir*0}/drawable/ic_launcher_legacy.xml"
+            line="2"
+            column="1"
+            startOffset="39"
+            endLine="29"
+            endColumn="10"
+            endOffset="1392"/>
+        <location id="R.color.md_theme_on_tertiary_container"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="17"
+            column="12"
+            startOffset="752"
+            endLine="17"
+            endColumn="49"
+            endOffset="789"/>
+    </map>
+
+</incidents>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">69714855469</string>
+    <string name="google_api_key" translatable="false">AIzaSyCGQxPKL_01C-x5Pv3vTqFZMUxc1TUzdbw</string>
+    <string name="google_app_id" translatable="false">1:69714855469:android:bfc57e4b256bb7257a1aa4</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCGQxPKL_01C-x5Pv3vTqFZMUxc1TUzdbw</string>
+    <string name="google_storage_bucket" translatable="false">finsim-89deb.firebasestorage.app</string>
+    <string name="project_id" translatable="false">finsim-89deb</string>
+</resources>

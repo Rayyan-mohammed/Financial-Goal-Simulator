@@ -1,0 +1,2574 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.0.2" type="incidents">
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="54"
+            column="22"
+            startOffset="2130"
+            endLine="54"
+            endColumn="31"
+            endOffset="2139"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Backup &amp; Settings&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="64"
+            column="25"
+            startOffset="2606"
+            endLine="64"
+            endColumn="61"
+            endOffset="2642"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Protect your financial data and customize app settings&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="72"
+            column="25"
+            startOffset="3034"
+            endLine="72"
+            endColumn="94"
+            endOffset="3103"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_info_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_info_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="104"
+            column="25"
+            startOffset="4508"
+            endLine="104"
+            endColumn="69"
+            endOffset="4552"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Backup Status&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="101"
+            column="25"
+            startOffset="4311"
+            endLine="101"
+            endColumn="53"
+            endOffset="4339"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_phone_android_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_phone_android_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="152"
+            column="25"
+            startOffset="6779"
+            endLine="152"
+            endColumn="78"
+            endOffset="6832"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Local Backup&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="149"
+            column="25"
+            startOffset="6583"
+            endLine="149"
+            endColumn="52"
+            endOffset="6610"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Create and restore backups stored locally on your device&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="159"
+            column="25"
+            startOffset="7125"
+            endLine="159"
+            endColumn="96"
+            endOffset="7196"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Create Backup&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="176"
+            column="29"
+            startOffset="8073"
+            endLine="176"
+            endColumn="57"
+            endOffset="8101"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Restore&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="186"
+            column="29"
+            startOffset="8636"
+            endLine="186"
+            endColumn="51"
+            endOffset="8658"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_import_export_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_import_export_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="219"
+            column="25"
+            startOffset="10055"
+            endLine="219"
+            endColumn="78"
+            endOffset="10108"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Data Management&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="216"
+            column="25"
+            startOffset="9856"
+            endLine="216"
+            endColumn="55"
+            endOffset="9886"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Export your data for sharing or import from other devices&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="226"
+            column="25"
+            startOffset="10401"
+            endLine="226"
+            endColumn="97"
+            endOffset="10473"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Export Data&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="243"
+            column="29"
+            startOffset="11348"
+            endLine="243"
+            endColumn="55"
+            endOffset="11374"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Import Data&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="253"
+            column="29"
+            startOffset="11921"
+            endLine="253"
+            endColumn="55"
+            endOffset="11947"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_cloud_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_cloud_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="286"
+            column="25"
+            startOffset="13344"
+            endLine="286"
+            endColumn="70"
+            endOffset="13389"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Cloud Sync (Coming Soon)&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="283"
+            column="25"
+            startOffset="13136"
+            endLine="283"
+            endColumn="64"
+            endOffset="13175"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Sync your data across multiple devices using Google Drive or Firebase&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="293"
+            column="25"
+            startOffset="13682"
+            endLine="293"
+            endColumn="109"
+            endOffset="13766"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Learn More&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="302"
+            column="25"
+            startOffset="14253"
+            endLine="302"
+            endColumn="50"
+            endOffset="14278"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_info_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_info_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="333"
+            column="25"
+            startOffset="15619"
+            endLine="333"
+            endColumn="69"
+            endOffset="15663"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;App Information&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="330"
+            column="25"
+            startOffset="15420"
+            endLine="330"
+            endColumn="55"
+            endOffset="15450"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="54"
+            column="22"
+            startOffset="2130"
+            endLine="54"
+            endColumn="31"
+            endOffset="2139"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Set Your Financial Goal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="64"
+            column="25"
+            startOffset="2604"
+            endLine="64"
+            endColumn="63"
+            endOffset="2642"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Define your target and track your progress&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="72"
+            column="25"
+            startOffset="3034"
+            endLine="72"
+            endColumn="82"
+            endOffset="3091"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Goal name&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="86"
+            column="17"
+            startOffset="3671"
+            endLine="86"
+            endColumn="41"
+            endOffset="3695"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Total goal cost&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="103"
+            column="17"
+            startOffset="4508"
+            endLine="103"
+            endColumn="47"
+            endOffset="4538"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Down payment target&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="121"
+            column="17"
+            startOffset="5393"
+            endLine="121"
+            endColumn="51"
+            endOffset="5427"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Monthly saving capacity&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="139"
+            column="17"
+            startOffset="6289"
+            endLine="139"
+            endColumn="55"
+            endOffset="6327"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Start date&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="157"
+            column="17"
+            startOffset="7186"
+            endLine="157"
+            endColumn="42"
+            endOffset="7211"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_preview_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_preview_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="199"
+            column="25"
+            startOffset="9168"
+            endLine="199"
+            endColumn="72"
+            endOffset="9215"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Goal Preview&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="196"
+            column="25"
+            startOffset="8972"
+            endLine="196"
+            endColumn="52"
+            endOffset="8999"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Create My Goal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="221"
+            column="17"
+            startOffset="10195"
+            endLine="221"
+            endColumn="46"
+            endOffset="10224"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="54"
+            column="22"
+            startOffset="2128"
+            endLine="54"
+            endColumn="31"
+            endOffset="2137"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Financial Dashboard&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="64"
+            column="25"
+            startOffset="2607"
+            endLine="64"
+            endColumn="59"
+            endOffset="2641"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Comprehensive financial insights and recommendations&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="72"
+            column="25"
+            startOffset="3033"
+            endLine="72"
+            endColumn="92"
+            endOffset="3100"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_dashboard_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_dashboard_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="104"
+            column="25"
+            startOffset="4513"
+            endLine="104"
+            endColumn="74"
+            endOffset="4562"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Portfolio Summary&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="101"
+            column="25"
+            startOffset="4312"
+            endLine="101"
+            endColumn="57"
+            endOffset="4344"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_pie_chart_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_pie_chart_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="142"
+            column="25"
+            startOffset="6359"
+            endLine="142"
+            endColumn="74"
+            endOffset="6408"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Goals Overview&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="139"
+            column="25"
+            startOffset="6161"
+            endLine="139"
+            endColumn="54"
+            endOffset="6190"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_trending_up_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_trending_up_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="158"
+            column="25"
+            startOffset="7211"
+            endLine="158"
+            endColumn="76"
+            endOffset="7262"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Monthly Progress Trend&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="155"
+            column="25"
+            startOffset="7005"
+            endLine="155"
+            endColumn="62"
+            endOffset="7042"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_goal_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_goal_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="58"
+            column="25"
+            startOffset="2362"
+            endLine="58"
+            endColumn="69"
+            endOffset="2406"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Goal Overview&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="55"
+            column="25"
+            startOffset="2166"
+            endLine="55"
+            endColumn="53"
+            endOffset="2194"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_chart_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_chart_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="97"
+            column="25"
+            startOffset="4199"
+            endLine="97"
+            endColumn="70"
+            endOffset="4244"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Progress Chart&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="94"
+            column="25"
+            startOffset="3999"
+            endLine="94"
+            endColumn="54"
+            endOffset="4028"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_analytics_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_analytics_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="139"
+            column="25"
+            startOffset="6134"
+            endLine="139"
+            endColumn="74"
+            endOffset="6183"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Advanced Financial Insights&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="136"
+            column="25"
+            startOffset="5923"
+            endLine="136"
+            endColumn="67"
+            endOffset="5965"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_savings_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_savings_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="178"
+            column="25"
+            startOffset="7987"
+            endLine="178"
+            endColumn="72"
+            endOffset="8034"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Log Monthly Progress&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="175"
+            column="25"
+            startOffset="7781"
+            endLine="175"
+            endColumn="60"
+            endOffset="7816"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Amount saved this month&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="186"
+            column="25"
+            startOffset="8431"
+            endLine="186"
+            endColumn="63"
+            endOffset="8469"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Log This Month&apos;s Progress&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="204"
+            column="25"
+            startOffset="9444"
+            endLine="204"
+            endColumn="65"
+            endOffset="9484"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_calculate_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_calculate_24"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="234"
+            column="25"
+            startOffset="10771"
+            endLine="234"
+            endColumn="74"
+            endOffset="10820"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Loan EMI Calculator&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="231"
+            column="25"
+            startOffset="10566"
+            endLine="231"
+            endColumn="59"
+            endOffset="10600"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Calculate loan options for the remaining amount after your down payment&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="242"
+            column="25"
+            startOffset="11172"
+            endLine="242"
+            endColumn="111"
+            endOffset="11258"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Annual interest rate&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="250"
+            column="25"
+            startOffset="11693"
+            endLine="250"
+            endColumn="60"
+            endOffset="11728"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Maximum affordable EMI&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="268"
+            column="25"
+            startOffset="12694"
+            endLine="268"
+            endColumn="62"
+            endOffset="12731"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Calculate EMI Options&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="286"
+            column="25"
+            startOffset="13695"
+            endLine="286"
+            endColumn="61"
+            endOffset="13731"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;EMI Calculation Result&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="312"
+            column="33"
+            startOffset="15038"
+            endLine="312"
+            endColumn="70"
+            endOffset="15075"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Login&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="9"
+            column="9"
+            startOffset="280"
+            endLine="9"
+            endColumn="29"
+            endOffset="300"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="15"
+            column="6"
+            startOffset="487"
+            endLine="15"
+            endColumn="14"
+            endOffset="495"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Email&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="17"
+            column="9"
+            startOffset="540"
+            endLine="17"
+            endColumn="29"
+            endOffset="560"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="23"
+            column="6"
+            startOffset="752"
+            endLine="23"
+            endColumn="14"
+            endOffset="760"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Password&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="25"
+            column="9"
+            startOffset="808"
+            endLine="25"
+            endColumn="32"
+            endOffset="831"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Login&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="41"
+            column="9"
+            startOffset="1332"
+            endLine="41"
+            endColumn="29"
+            endOffset="1352"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Sign Up&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="48"
+            column="9"
+            startOffset="1553"
+            endLine="48"
+            endColumn="31"
+            endOffset="1575"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableTopCompat=&quot;@drawable/ic_person_24&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableTopCompat"
+                value="@drawable/ic_person_24"/>
+            <fix-attribute
+                description="Delete drawableTop"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableTop"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="61"
+            column="25"
+            startOffset="2450"
+            endLine="61"
+            endColumn="69"
+            endOffset="2494"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableTint` instead of `android:drawableTint`">
+        <fix-composite>
+            <fix-attribute
+                description="Set drawableTint=&quot;?attr/colorPrimary&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableTint"
+                value="?attr/colorPrimary"/>
+            <fix-attribute
+                description="Delete drawableTint"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableTint"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="63"
+            column="25"
+            startOffset="2573"
+            endLine="63"
+            endColumn="66"
+            endOffset="2614"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Welcome&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="58"
+            column="25"
+            startOffset="2265"
+            endLine="58"
+            endColumn="47"
+            endOffset="2287"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Track your financial goals and achieve your dreams&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="69"
+            column="25"
+            startOffset="2849"
+            endLine="69"
+            endColumn="90"
+            endOffset="2914"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Your Goals&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="83"
+            column="17"
+            startOffset="3460"
+            endLine="83"
+            endColumn="42"
+            endOffset="3485"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="107"
+            column="18"
+            startOffset="4462"
+            endLine="107"
+            endColumn="27"
+            endOffset="4471"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;No goals yet&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="118"
+            column="21"
+            startOffset="4931"
+            endLine="118"
+            endColumn="48"
+            endOffset="4958"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Create your first financial goal to get started&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="127"
+            column="21"
+            startOffset="5371"
+            endLine="127"
+            endColumn="83"
+            endOffset="5433"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Create Goal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="145"
+            column="9"
+            startOffset="6070"
+            endLine="145"
+            endColumn="35"
+            endOffset="6096"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Sign up&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="9"
+            column="9"
+            startOffset="280"
+            endLine="9"
+            endColumn="31"
+            endOffset="302"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="15"
+            column="6"
+            startOffset="489"
+            endLine="15"
+            endColumn="14"
+            endOffset="497"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Display Name (optional)&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="17"
+            column="9"
+            startOffset="548"
+            endLine="17"
+            endColumn="47"
+            endOffset="586"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="23"
+            column="6"
+            startOffset="776"
+            endLine="23"
+            endColumn="14"
+            endOffset="784"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Email&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="25"
+            column="9"
+            startOffset="829"
+            endLine="25"
+            endColumn="29"
+            endOffset="849"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="31"
+            column="6"
+            startOffset="1040"
+            endLine="31"
+            endColumn="14"
+            endOffset="1048"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Password (minimum 6 characters)&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="33"
+            column="9"
+            startOffset="1096"
+            endLine="33"
+            endColumn="55"
+            endOffset="1142"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Create Account&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="49"
+            column="9"
+            startOffset="1644"
+            endLine="49"
+            endColumn="38"
+            endOffset="1673"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/item_goal.xml"
+            line="32"
+            column="14"
+            startOffset="1164"
+            endLine="32"
+            endColumn="23"
+            endOffset="1173"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/item_goal.xml"
+            line="100"
+            column="10"
+            startOffset="3945"
+            endLine="100"
+            endColumn="19"
+            endOffset="3954"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Financial Dashboard&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/menu/main_menu.xml"
+            line="8"
+            column="9"
+            startOffset="272"
+            endLine="8"
+            endColumn="44"
+            endOffset="307"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Backup &amp; Settings&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/menu/main_menu.xml"
+            line="14"
+            column="9"
+            startOffset="450"
+            endLine="14"
+            endColumn="46"
+            endOffset="487"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Profile&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/menu/main_menu.xml"
+            line="20"
+            column="9"
+            startOffset="630"
+            endLine="20"
+            endColumn="32"
+            endOffset="653"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Logout&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/menu/main_menu.xml"
+            line="26"
+            column="9"
+            startOffset="795"
+            endLine="26"
+            endColumn="31"
+            endOffset="817"/>
+    </incident>
+
+    <incident
+        id="MonochromeLauncherIcon"
+        severity="warning"
+        message="The application adaptive icon is missing a monochrome tag">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-anydpi-v26/ic_launcher.xml"
+            line="2"
+            column="1"
+            startOffset="39"
+            endLine="5"
+            endColumn="17"
+            endOffset="272"/>
+    </incident>
+
+    <incident
+        id="MonochromeLauncherIcon"
+        severity="warning"
+        message="The application adaptive roundIcon is missing a monochrome tag">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-anydpi-v26/ic_launcher_round.xml"
+            line="2"
+            column="1"
+            startOffset="39"
+            endLine="5"
+            endColumn="17"
+            endOffset="272"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="This folder configuration (`v23`) is unnecessary; `minSdkVersion` is 23. Merge all the resources in this folder into `values-night`.">
+        <fix-data file="${:app*debug*sourceProvider*0*resDir*0}/values-night-v23" folderName="values-night" requiresApi="23"/>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/values-night-v23"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="This folder configuration (`v23`) is unnecessary; `minSdkVersion` is 23. Merge all the resources in this folder into `values`.">
+        <fix-data file="${:app*debug*sourceProvider*0*resDir*0}/values-v23" folderName="values" requiresApi="23"/>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/values-v23"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="84"
+            column="36"
+            startOffset="3347"
+            endLine="84"
+            endColumn="56"
+            endOffset="3367"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="87"
+            column="38"
+            startOffset="3559"
+            endLine="87"
+            endColumn="66"
+            endOffset="3587"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="87"
+            column="38"
+            startOffset="3559"
+            endLine="87"
+            endColumn="53"
+            endOffset="3574"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="90"
+            column="36"
+            startOffset="3689"
+            endLine="90"
+            endColumn="56"
+            endOffset="3709"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="91"
+            column="38"
+            startOffset="3749"
+            endLine="91"
+            endColumn="61"
+            endOffset="3772"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="96"
+            column="30"
+            startOffset="3909"
+            endLine="96"
+            endColumn="60"
+            endOffset="3939"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="97"
+            column="29"
+            startOffset="3970"
+            endLine="97"
+            endColumn="75"
+            endOffset="4016"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="97"
+            column="29"
+            startOffset="3970"
+            endLine="97"
+            endColumn="44"
+            endOffset="3985"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="97"
+            column="70"
+            startOffset="4011"
+            endLine="97"
+            endColumn="75"
+            endOffset="4016"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="105"
+            column="33"
+            startOffset="4224"
+            endLine="105"
+            endColumn="53"
+            endOffset="4244"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/BackupSettingsActivity.java"
+            line="110"
+            column="41"
+            startOffset="4451"
+            endLine="110"
+            endColumn="62"
+            endOffset="4472"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/CreateGoalActivity.java"
+            line="120"
+            column="31"
+            startOffset="4973"
+            endLine="120"
+            endColumn="44"
+            endOffset="4986"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/CreateGoalActivity.java"
+            line="140"
+            column="39"
+            startOffset="5578"
+            endLine="140"
+            endColumn="52"
+            endOffset="5591"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/CreateGoalActivity.java"
+            line="280"
+            column="41"
+            startOffset="11799"
+            endLine="280"
+            endColumn="78"
+            endOffset="11836"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/CreateGoalActivity.java"
+            line="287"
+            column="55"
+            startOffset="12267"
+            endLine="287"
+            endColumn="93"
+            endOffset="12305"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/FinancialDashboardActivity.java"
+            line="113"
+            column="57"
+            startOffset="4601"
+            endLine="113"
+            endColumn="95"
+            endOffset="4639"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/FinancialDashboardActivity.java"
+            line="169"
+            column="84"
+            startOffset="7399"
+            endLine="169"
+            endColumn="121"
+            endOffset="7436"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/FinancialDashboardActivity.java"
+            line="184"
+            column="45"
+            startOffset="8148"
+            endLine="184"
+            endColumn="86"
+            endOffset="8189"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="169"
+            column="39"
+            startOffset="7096"
+            endLine="169"
+            endColumn="74"
+            endOffset="7131"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="215"
+            column="53"
+            startOffset="9581"
+            endLine="215"
+            endColumn="90"
+            endOffset="9618"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="227"
+            column="59"
+            startOffset="10431"
+            endLine="227"
+            endColumn="97"
+            endOffset="10469"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="247"
+            column="46"
+            startOffset="11550"
+            endLine="247"
+            endColumn="87"
+            endOffset="11591"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="324"
+            column="24"
+            startOffset="15200"
+            endLine="324"
+            endColumn="36"
+            endOffset="15212"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="336"
+            column="28"
+            startOffset="15731"
+            endLine="336"
+            endColumn="44"
+            endOffset="15747"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="348"
+            column="28"
+            startOffset="16359"
+            endLine="348"
+            endColumn="44"
+            endOffset="16375"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="377"
+            column="28"
+            startOffset="17750"
+            endLine="377"
+            endColumn="44"
+            endOffset="17766"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="392"
+            column="28"
+            startOffset="18583"
+            endLine="392"
+            endColumn="44"
+            endOffset="18599"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="421"
+            column="36"
+            startOffset="20222"
+            endLine="421"
+            endColumn="52"
+            endOffset="20238"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="444"
+            column="36"
+            startOffset="21642"
+            endLine="444"
+            endColumn="52"
+            endOffset="21658"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="Unnecessary; SDK_INT is always >= 23">
+        <fix-data conditional="true"/>
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalDetailActivity.java"
+            line="470"
+            column="21"
+            startOffset="22930"
+            endLine="470"
+            endColumn="89"
+            endOffset="22998"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalsAdapter.java"
+            line="35"
+            column="32"
+            startOffset="1156"
+            endLine="35"
+            endColumn="80"
+            endOffset="1204"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalsAdapter.java"
+            line="36"
+            column="30"
+            startOffset="1236"
+            endLine="36"
+            endColumn="129"
+            endOffset="1335"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalsAdapter.java"
+            line="36"
+            column="30"
+            startOffset="1236"
+            endLine="36"
+            endColumn="40"
+            endOffset="1246"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalsAdapter.java"
+            line="36"
+            column="81"
+            startOffset="1287"
+            endLine="36"
+            endColumn="95"
+            endOffset="1301"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalsAdapter.java"
+            line="50"
+            column="39"
+            startOffset="1811"
+            endLine="50"
+            endColumn="72"
+            endOffset="1844"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/GoalsAdapter.java"
+            line="72"
+            column="9"
+            startOffset="2458"
+            endLine="72"
+            endColumn="31"
+            endOffset="2480"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/repository/FirebaseRepository.java"
+            line="354"
+            column="83"
+            startOffset="15273"
+            endLine="354"
+            endColumn="94"
+            endOffset="15284"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/repository/FirebaseRepository.java"
+            line="625"
+            column="45"
+            startOffset="28633"
+            endLine="625"
+            endColumn="56"
+            endOffset="28644"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/financialgoalsimulator/utils/ChartHelper.java"
+            line="139"
+            column="24"
+            startOffset="5754"
+            endLine="139"
+            endColumn="54"
+            endOffset="5784"/>
+    </incident>
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 36"
+            oldString="34"
+            replacement="36"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="16"
+            column="9"
+            startOffset="362"
+            endLine="16"
+            endColumn="21"
+            endOffset="374"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.android.tools:desugar_jdk_libs than 2.0.4 is available: 2.1.5">
+        <fix-replace
+            description="Change to 2.1.5"
+            family="Update versions"
+            oldString="2.0.4"
+            replacement="2.1.5"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="48"
+            column="27"
+            startOffset="1074"
+            endLine="48"
+            endColumn="69"
+            endOffset="1116"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1">
+        <fix-replace
+            description="Change to 1.7.1"
+            family="Update versions"
+            oldString="1.6.1"
+            replacement="1.7.1"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="50"
+            column="20"
+            startOffset="1141"
+            endLine="50"
+            endColumn="56"
+            endOffset="1177"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.11.0 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.11.0"
+            replacement="1.13.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="51"
+            column="20"
+            startOffset="1197"
+            endLine="51"
+            endColumn="65"
+            endOffset="1242"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1">
+        <fix-replace
+            description="Change to 2.2.1"
+            family="Update versions"
+            oldString="2.1.4"
+            replacement="2.2.1"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="52"
+            column="20"
+            startOffset="1262"
+            endLine="52"
+            endColumn="70"
+            endOffset="1312"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.fragment:fragment than 1.6.2 is available: 1.8.9">
+        <fix-replace
+            description="Change to 1.8.9"
+            family="Update versions"
+            oldString="1.6.2"
+            replacement="1.8.9"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="53"
+            column="20"
+            startOffset="1332"
+            endLine="53"
+            endColumn="54"
+            endOffset="1366"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.activity:activity than 1.8.2 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.8.2"
+            replacement="1.11.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="54"
+            column="20"
+            startOffset="1386"
+            endLine="54"
+            endColumn="54"
+            endOffset="1420"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel than 2.6.2 is available: 2.9.4">
+        <fix-replace
+            description="Change to 2.9.4"
+            family="Update versions"
+            oldString="2.6.2"
+            replacement="2.9.4"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="57"
+            column="20"
+            startOffset="1470"
+            endLine="57"
+            endColumn="66"
+            endOffset="1516"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-livedata than 2.6.2 is available: 2.9.4">
+        <fix-replace
+            description="Change to 2.9.4"
+            family="Update versions"
+            oldString="2.6.2"
+            replacement="2.9.4"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="58"
+            column="20"
+            startOffset="1536"
+            endLine="58"
+            endColumn="65"
+            endOffset="1581"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-common-java8 than 2.6.2 is available: 2.9.4">
+        <fix-replace
+            description="Change to 2.9.4"
+            family="Update versions"
+            oldString="2.6.2"
+            replacement="2.9.4"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="59"
+            column="20"
+            startOffset="1601"
+            endLine="59"
+            endColumn="69"
+            endOffset="1650"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-fragment than 2.7.5 is available: 2.9.5">
+        <fix-replace
+            description="Change to 2.9.5"
+            family="Update versions"
+            oldString="2.7.5"
+            replacement="2.9.5"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="62"
+            column="20"
+            startOffset="1689"
+            endLine="62"
+            endColumn="67"
+            endOffset="1736"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-ui than 2.7.5 is available: 2.9.5">
+        <fix-replace
+            description="Change to 2.9.5"
+            family="Update versions"
+            oldString="2.7.5"
+            replacement="2.9.5"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="63"
+            column="20"
+            startOffset="1756"
+            endLine="63"
+            endColumn="61"
+            endOffset="1797"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.databinding:databinding-runtime than 8.1.4 is available: 8.13.0">
+        <fix-replace
+            description="Change to 8.13.0"
+            family="Update versions"
+            oldString="8.1.4"
+            replacement="8.13.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="66"
+            column="20"
+            startOffset="1855"
+            endLine="66"
+            endColumn="68"
+            endOffset="1903"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.firebase:firebase-bom than 32.2.3 is available: 34.4.0">
+        <fix-replace
+            description="Change to 34.4.0"
+            family="Update versions"
+            oldString="32.2.3"
+            replacement="34.4.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="75"
+            column="29"
+            startOffset="2217"
+            endLine="75"
+            endColumn="70"
+            endOffset="2258"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/AppTheme`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_backup_settings.xml"
+            line="8"
+            column="5"
+            startOffset="348"
+            endLine="8"
+            endColumn="44"
+            endOffset="387"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/AppTheme`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_create_goal.xml"
+            line="8"
+            column="5"
+            startOffset="348"
+            endLine="8"
+            endColumn="44"
+            endOffset="387"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/AppTheme`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_financial_dashboard.xml"
+            line="8"
+            column="5"
+            startOffset="348"
+            endLine="8"
+            endColumn="44"
+            endOffset="387"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/AppTheme`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_goal_detail.xml"
+            line="8"
+            column="5"
+            startOffset="348"
+            endLine="8"
+            endColumn="44"
+            endOffset="387"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/AppTheme`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="8"
+            column="5"
+            startOffset="347"
+            endLine="8"
+            endColumn="44"
+            endOffset="386"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-xhdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-xhdpi/ic_launcher_round.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-xxxhdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-xxxhdpi/ic_launcher_round.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-mdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-mdpi/ic_launcher_round.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-xxhdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-xxhdpi/ic_launcher_round.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-hdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-hdpi/ic_launcher_round.png"/>
+    </incident>
+
+</incidents>

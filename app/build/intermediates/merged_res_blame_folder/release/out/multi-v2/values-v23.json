@@ -1,0 +1,85 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.financialgoalsimulator.app-mergeReleaseResources-51:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "/home/zeeshan/.gradle/caches/transforms-3/da5790fb741bbbead52e678feb08356f/transformed/cardview-1.0.0/res/values-v23/values-v23.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "200"
+                    },
+                    "to": {
+                        "startLines": "92",
+                        "startColumns": "4",
+                        "startOffsets": "5361",
+                        "endLines": "94",
+                        "endColumns": "12",
+                        "endOffsets": "5506"
+                    }
+                },
+                {
+                    "source": "/home/zeeshan/.gradle/caches/transforms-3/3cb8dcf682a67f9f343b336e21ac89d8/transformed/material-1.11.0/res/values-v23/values-v23.xml",
+                    "from": {
+                        "startLines": "2,5,9,13,16,19,22,25,28,32",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,271,413,574,784,991,1198,1401,1603,1868",
+                        "endLines": "4,8,12,15,18,21,24,27,31,35",
+                        "endColumns": "10,10,10,10,10,10,10,10,10,10",
+                        "endOffsets": "266,408,569,779,986,1193,1396,1598,1863,2136"
+                    },
+                    "to": {
+                        "startLines": "95,98,102,106,109,112,115,118,121,125",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "5511,5727,5869,6030,6240,6447,6654,6857,7059,7324",
+                        "endLines": "97,101,105,108,111,114,117,120,124,128",
+                        "endColumns": "10,10,10,10,10,10,10,10,10,10",
+                        "endOffsets": "5722,5864,6025,6235,6442,6649,6852,7054,7319,7592"
+                    }
+                },
+                {
+                    "source": "/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values-v23/styles.xml",
+                    "from": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "113",
+                        "endLines": "44",
+                        "endColumns": "12",
+                        "endOffsets": "2464"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "43",
+                        "endColumns": "12",
+                        "endOffsets": "2179"
+                    }
+                },
+                {
+                    "source": "/home/zeeshan/.gradle/caches/transforms-3/cd32c0f2f8d5f6957f35de20b9d1cbcb/transformed/appcompat-1.6.1/res/values-v23/values-v23.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,20,34,35,36,39,43,44,45,46",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,190,325,400,487,1225,1975,2094,2221,2443,2667,2782,2889,3002",
+                        "endLines": "2,3,4,5,19,33,34,35,38,42,43,44,45,49",
+                        "endColumns": "134,134,74,86,12,12,118,126,12,12,114,106,112,12",
+                        "endOffsets": "185,320,395,482,1220,1970,2089,2216,2438,2662,2777,2884,2997,3227"
+                    },
+                    "to": {
+                        "startLines": "44,45,46,47,48,62,76,77,78,81,85,86,87,88",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "2184,2319,2454,2529,2616,3354,4104,4223,4350,4572,4796,4911,5018,5131",
+                        "endLines": "44,45,46,47,61,75,76,77,80,84,85,86,87,91",
+                        "endColumns": "134,134,74,86,12,12,118,126,12,12,114,106,112,12",
+                        "endOffsets": "2314,2449,2524,2611,3349,4099,4218,4345,4567,4791,4906,5013,5126,5356"
+                    }
+                }
+            ]
+        }
+    ]
+}

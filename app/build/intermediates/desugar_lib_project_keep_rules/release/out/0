@@ -1,0 +1,9 @@
+-keep class j$.util.function.Consumer$-CC {
+    java.util.function.Consumer $default$andThen(java.util.function.Consumer, java.util.function.Consumer);
+}
+-keep class java.util.function.Consumer { *; }
+-keep class j$.util.function.Function$-CC {
+    java.util.function.Function $default$andThen(java.util.function.Function, java.util.function.Function);
+    java.util.function.Function $default$compose(java.util.function.Function, java.util.function.Function);
+}
+-keep class java.util.function.Function { *; }

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#2E3A47"
+        android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+    
+    <!-- Progress ring - gray part -->
+    <path
+        android:fillColor="#A8B3C0"
+        android:pathData="M54,54m-40,0a40,40 0,0 1,80 0a40,40 0,0 1,-80 0z
+                         M54,54m-30,0a30,30 0,0 0,60 0a30,30 0,0 0,-60 0z" />
+    
+    <!-- Progress ring - green part (approximately 60% of circle) -->
+    <path
+        android:fillColor="#7CB342"
+        android:pathData="M54,14 A 40,40 0 0,1 88.4,68.8 L 78.4,63.04 A 30,30 0 0,0 54,24 Z" />
+    
+    <!-- Rupee symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,42 L66,42 L66,44 L56,44 C58.2,46.2 59.8,49.1 60,52.5 L66,52.5 L66,54.5 L59.8,54.5 C59.2,58.8 56.1,62.4 51.5,64 L58,70 L55,70 L48,63.5 C47.3,63.6 46.7,63.7 46,63.7 C40.5,63.7 36,59.2 36,53.7 L38,53.7 C38,58.1 41.6,61.7 46,61.7 C50.4,61.7 54,58.1 54,53.7 L54,52.5 L42,52.5 L42,50.5 L54,50.5 C53.8,47.9 52.8,45.5 51.2,43.5 L54,43.5 L60,43.5 L60,41.5 L42,41.5 L42,42 Z
+                         M36,38 L66,38 L66,40 L36,40 L36,38 Z" />
+</vector>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Light Theme Colors -->
+    <color name="md_theme_primary">#1976D2</color>
+    <color name="md_theme_on_primary">#FFFFFF</color>
+    <color name="md_theme_primary_container">#D1E4FF</color>
+    <color name="md_theme_on_primary_container">#001D36</color>
+    
+    <color name="md_theme_secondary">#535F70</color>
+    <color name="md_theme_on_secondary">#FFFFFF</color>
+    <color name="md_theme_secondary_container">#D7E3F7</color>
+    <color name="md_theme_on_secondary_container">#101C2B</color>
+    
+    <color name="md_theme_tertiary">#6B5778</color>
+    <color name="md_theme_on_tertiary">#FFFFFF</color>
+    <color name="md_theme_tertiary_container">#F2DAFF</color>
+    <color name="md_theme_on_tertiary_container">#251431</color>
+    
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_on_error">#FFFFFF</color>
+    <color name="md_theme_error_container">#FFDAD6</color>
+    <color name="md_theme_on_error_container">#410002</color>
+    
+    <color name="md_theme_background">#FDFCFF</color>
+    <color name="md_theme_on_background">#1A1C1E</color>
+    
+    <color name="md_theme_surface">#FDFCFF</color>
+    <color name="md_theme_on_surface">#1A1C1E</color>
+    <color name="md_theme_surface_variant">#DFE2EB</color>
+    <color name="md_theme_on_surface_variant">#43474E</color>
+    
+    <color name="md_theme_outline">#73777F</color>
+    <color name="md_theme_outline_variant">#C3C7CF</color>
+    
+    <!-- Success color for completed goals -->
+    <color name="success_green">#4CAF50</color>
+    <color name="success_green_container">#E8F5E8</color>
+    
+    <!-- Warning color for behind schedule -->
+    <color name="warning_orange">#FF9800</color>
+    <color name="warning_orange_container">#FFF3E0</color>
+</resources>

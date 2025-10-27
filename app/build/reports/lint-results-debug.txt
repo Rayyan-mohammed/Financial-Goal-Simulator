@@ -1,0 +1,692 @@
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/utils/ChartHelper.java:139: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+                return String.format("%.0f%%", value);
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/CreateGoalActivity.java:280: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+                   .append(" (").append(String.format("%.1f", INFLATION_RATE)).append("% inflation)\n\n");
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/CreateGoalActivity.java:287: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+                       .append("/month with ").append(String.format("%.0f", SIP_RETURN_RATE))
+                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/FinancialDashboardActivity.java:113: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+            summary.append("Overall Progress: ").append(String.format("%.1f", overallProgress)).append("%");
+                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/FinancialDashboardActivity.java:169: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+        retirementText.append("💡 Based on 25x annual expenses rule with ").append(String.format("%.0f", expectedReturn)).append("% returns");
+                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/FinancialDashboardActivity.java:184: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+        taxText.append("Tax Slab: ").append(String.format("%.0f", taxSavings.taxSlab)).append("%\n");
+                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/repository/FirebaseRepository.java:354: Warning: Implicitly using the default locale is a common source of bugs: Use toLowerCase(Locale) instead. For strings meant to be internal use Locale.ROOT, otherwise Locale.getDefault(). [DefaultLocale]
+                    String errorDetails = e.getMessage() != null ? e.getMessage().toLowerCase() : "";
+                                                                                  ~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/repository/FirebaseRepository.java:625: Warning: Implicitly using the default locale is a common source of bugs: Use toLowerCase(Locale) instead. For strings meant to be internal use Locale.ROOT, otherwise Locale.getDefault(). [DefaultLocale]
+            String message = e.getMessage().toLowerCase();
+                                            ~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:215: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+            insights.append("Future cost (").append(String.format("%.1f", INFLATION_RATE)).append("% inflation): ")
+                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:227: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+            insights.append("SIP amount needed (").append(String.format("%.0f", SIP_RETURN_RATE)).append("% return): ")
+                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:247: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+        insights.append("Progress: ").append(String.format("%.1f", progressPercentage)).append("%\n");
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalsAdapter.java:50: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+            holder.tvProgress.setText(String.format("%.0f%%", progress));
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "DefaultLocale":
+   Calling String#toLowerCase() or #toUpperCase() without specifying an
+   explicit locale is a common source of bugs. The reason for that is that
+   those methods will use the current locale on the user's device, and even
+   though the code appears to work correctly when you are developing the app,
+   it will fail in some locales. For example, in the Turkish locale, the
+   uppercase replacement for i is not I.
+
+   If you want the methods to just perform ASCII replacement, for example to
+   convert an enum name, call String#toUpperCase(Locale.US) instead. If you
+   really want to use the current locale, call
+   String#toUpperCase(Locale.getDefault()) instead.
+
+   https://developer.android.com/reference/java/util/Locale.html#default_locale
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:16: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk 34
+        ~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application runs on a version of Android that is more recent than
+   your targetSdkVersion specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdkVersion
+   is less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:48: Warning: A newer version of com.android.tools:desugar_jdk_libs than 2.0.4 is available: 2.1.5 [GradleDependency]
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.4'
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:50: Warning: A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1 [GradleDependency]
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:51: Warning: A newer version of com.google.android.material:material than 1.11.0 is available: 1.13.0 [GradleDependency]
+    implementation 'com.google.android.material:material:1.11.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:52: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1 [GradleDependency]
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:53: Warning: A newer version of androidx.fragment:fragment than 1.6.2 is available: 1.8.9 [GradleDependency]
+    implementation 'androidx.fragment:fragment:1.6.2'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:54: Warning: A newer version of androidx.activity:activity than 1.8.2 is available: 1.11.0 [GradleDependency]
+    implementation 'androidx.activity:activity:1.8.2'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:57: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel than 2.6.2 is available: 2.9.4 [GradleDependency]
+    implementation "androidx.lifecycle:lifecycle-viewmodel:2.6.2"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:58: Warning: A newer version of androidx.lifecycle:lifecycle-livedata than 2.6.2 is available: 2.9.4 [GradleDependency]
+    implementation "androidx.lifecycle:lifecycle-livedata:2.6.2"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:59: Warning: A newer version of androidx.lifecycle:lifecycle-common-java8 than 2.6.2 is available: 2.9.4 [GradleDependency]
+    implementation "androidx.lifecycle:lifecycle-common-java8:2.6.2"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:62: Warning: A newer version of androidx.navigation:navigation-fragment than 2.7.5 is available: 2.9.5 [GradleDependency]
+    implementation "androidx.navigation:navigation-fragment:2.7.5"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:63: Warning: A newer version of androidx.navigation:navigation-ui than 2.7.5 is available: 2.9.5 [GradleDependency]
+    implementation "androidx.navigation:navigation-ui:2.7.5"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:66: Warning: A newer version of androidx.databinding:databinding-runtime than 8.1.4 is available: 8.13.0 [GradleDependency]
+    implementation 'androidx.databinding:databinding-runtime:8.1.4'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/build.gradle:75: Warning: A newer version of com.google.firebase:firebase-bom than 32.2.3 is available: 34.4.0 [GradleDependency]
+    implementation platform('com.google.firebase:firebase-bom:32.2.3')
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:104: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_info_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:152: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_phone_android_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:219: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_import_export_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:286: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_cloud_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:333: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_info_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:199: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_preview_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:104: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_dashboard_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:142: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_pie_chart_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:158: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_trending_up_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:58: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_goal_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:97: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_chart_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:139: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_analytics_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:178: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_savings_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:234: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableStart="@drawable/ic_calculate_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:61: Warning: Use app:drawableTopCompat instead of android:drawableTop [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableTop="@drawable/ic_person_24"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:63: Warning: Use app:drawableTint instead of android:drawableTint [UseCompatTextViewDrawableXml from androidx.appcompat]
+                        android:drawableTint="?attr/colorPrimary" />
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseCompatTextViewDrawableXml":
+   TextView uses android: compound drawable attributes instead of app: ones
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.appcompat
+   Feedback: https://issuetracker.google.com/issues/new?component=460343
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalsAdapter.java:72: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:470: Warning: Unnecessary; SDK_INT is always >= 23 [ObsoleteSdkInt]
+                if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.M) {
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values-night-v23: Warning: This folder configuration (v23) is unnecessary; minSdkVersion is 23. Merge all the resources in this folder into values-night. [ObsoleteSdkInt]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values-v23: Warning: This folder configuration (v23) is unnecessary; minSdkVersion is 23. Merge all the resources in this folder into values. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:8: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/AppTheme) [Overdraw]
+    android:background="?attr/colorSurface">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:8: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/AppTheme) [Overdraw]
+    android:background="?attr/colorSurface">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:8: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/AppTheme) [Overdraw]
+    android:background="?attr/colorSurface">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:8: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/AppTheme) [Overdraw]
+    android:background="?attr/colorSurface">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:8: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/AppTheme) [Overdraw]
+    android:background="?attr/colorSurface"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values/colors.xml:15: Warning: The resource R.color.md_theme_on_tertiary appears to be unused [UnusedResources]
+    <color name="md_theme_on_tertiary">#FFFFFF</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values/colors.xml:16: Warning: The resource R.color.md_theme_tertiary_container appears to be unused [UnusedResources]
+    <color name="md_theme_tertiary_container">#F2DAFF</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values/colors.xml:17: Warning: The resource R.color.md_theme_on_tertiary_container appears to be unused [UnusedResources]
+    <color name="md_theme_on_tertiary_container">#251431</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values/colors.xml:37: Warning: The resource R.color.success_green_container appears to be unused [UnusedResources]
+    <color name="success_green_container">#E8F5E8</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values/colors.xml:41: Warning: The resource R.color.warning_orange_container appears to be unused [UnusedResources]
+    <color name="warning_orange_container">#FFF3E0</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_launcher_legacy.xml:2: Warning: The resource R.drawable.ic_launcher_legacy appears to be unused [UnusedResources]
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+^
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-hdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-mdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xhdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xxhdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-hdpi/ic_launcher_round.png: Warning: Launcher icon used as round icon did not have a circular shape [IconLauncherShape]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-mdpi/ic_launcher_round.png: Warning: Launcher icon used as round icon did not have a circular shape [IconLauncherShape]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png: Warning: Launcher icon used as round icon did not have a circular shape [IconLauncherShape]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png: Warning: Launcher icon used as round icon did not have a circular shape [IconLauncherShape]
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png: Warning: Launcher icon used as round icon did not have a circular shape [IconLauncherShape]
+
+   Explanation for issues of type "IconLauncherShape":
+   According to the Android Design Guide
+   (https://material.io/design/iconography/) your launcher icons should "use a
+   distinct silhouette", a "three-dimensional, front view, with a slight
+   perspective as if viewed from above, so that users perceive some depth."
+
+   The unique silhouette implies that your launcher icon should not be a
+   filled square.
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml:2: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml:2: Warning: The application adaptive roundIcon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+
+   Explanation for issues of type "MonochromeLauncherIcon":
+   If android:roundIcon and android:icon are both in your manifest, you must
+   either remove the reference to android:roundIcon if it is not needed; or,
+   supply the monochrome icon in the drawable defined by the android:roundIcon
+   and android:icon attribute.
+
+   For example, if android:roundIcon and android:icon are both in the
+   manifest, a launcher might choose to use android:roundIcon over
+   android:icon to display the adaptive app icon. Therefore, your themed
+   application iconwill not show if your monochrome attribute is not also
+   specified in android:roundIcon.
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_login.xml:15: Warning: Missing autofillHints attribute [Autofill]
+    <EditText 
+     ~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_login.xml:23: Warning: Missing autofillHints attribute [Autofill]
+    <EditText 
+     ~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_signup.xml:15: Warning: Missing autofillHints attribute [Autofill]
+    <EditText 
+     ~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_signup.xml:23: Warning: Missing autofillHints attribute [Autofill]
+    <EditText 
+     ~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_signup.xml:31: Warning: Missing autofillHints attribute [Autofill]
+    <EditText 
+     ~~~~~~~~
+
+   Explanation for issues of type "Autofill":
+   Specify an autofillHints attribute when targeting SDK version 26 or higher
+   or explicitly specify that the view is not important for autofill. Your app
+   can help an autofill service classify the data correctly by providing the
+   meaning of each view that could be autofillable, such as views representing
+   usernames, passwords, credit card fields, email addresses, etc.
+
+   The hints can have any value, but it is recommended to use predefined
+   values like 'username' for a username or 'creditCardNumber' for a credit
+   card number. For a list of all predefined autofill hint constants, see the
+   AUTOFILL_HINT_ constants in the View reference at
+   https://developer.android.com/reference/android/view/View.html.
+
+   You can mark a view unimportant for autofill by specifying an
+   importantForAutofill attribute on that view or a parent view. See
+   https://developer.android.com/reference/android/view/View.html#setImportant
+   ForAutofill(int).
+
+   https://developer.android.com/guide/topics/text/autofill.html
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:54: Warning: Missing contentDescription attribute on image [ContentDescription]
+                    <ImageView
+                     ~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:54: Warning: Missing contentDescription attribute on image [ContentDescription]
+                    <ImageView
+                     ~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:54: Warning: Missing contentDescription attribute on image [ContentDescription]
+                    <ImageView
+                     ~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:107: Warning: Missing contentDescription attribute on image [ContentDescription]
+                <ImageView
+                 ~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/item_goal.xml:32: Warning: Missing contentDescription attribute on image [ContentDescription]
+            <ImageView
+             ~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/item_goal.xml:100: Warning: Missing contentDescription attribute on image [ContentDescription]
+        <ImageView
+         ~~~~~~~~~
+
+   Explanation for issues of type "ContentDescription":
+   Non-textual widgets like ImageViews and ImageButtons should use the
+   contentDescription attribute to specify a textual description of the widget
+   such that screen readers and other accessibility tools can adequately
+   describe the user interface.
+
+   Note that elements in application screens that are purely decorative and do
+   not provide any content or enable a user action should not have
+   accessibility content descriptions. In this case, set their descriptions to
+   @null. If your app's minSdkVersion is 16 or higher, you can instead set
+   these graphical elements' android:importantForAccessibility attributes to
+   no.
+
+   Note that for text fields, you should not set both the hint and the
+   contentDescription attributes since the hint will never be shown. Just set
+   the hint.
+
+   https://developer.android.com/guide/topics/ui/accessibility/apps#special-cases
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:170: Warning: 'clickable' attribute found, please also add 'focusable' [KeyboardInaccessibleWidget]
+                    android:clickable="true" />
+                    ~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "KeyboardInaccessibleWidget":
+   A widget that is declared to be clickable but not declared to be focusable
+   is not accessible via the keyboard. Please add the focusable attribute as
+   well.
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:84: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvBackupStatus.setText("✅ Backup Available");
+                                   ~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:87: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            tvLastBackupTime.setText("Last backup: " + backupDate);
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:87: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvLastBackupTime.setText("Last backup: " + backupDate);
+                                     ~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:90: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvBackupStatus.setText("⚠️ No Backup Found");
+                                   ~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:91: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvLastBackupTime.setText("No backup created yet");
+                                     ~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:96: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        tvAppVersion.setText("App Version: 1.0.0 (Build 1)");
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:97: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        tvDataUsage.setText("Data usage: ~" + calculateDataUsage() + " KB");
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:97: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        tvDataUsage.setText("Data usage: ~" + calculateDataUsage() + " KB");
+                            ~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:97: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        tvDataUsage.setText("Data usage: ~" + calculateDataUsage() + " KB");
+                                                                     ~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:105: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        btnCreateBackup.setText("Creating Backup...");
+                                ~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/BackupSettingsActivity.java:110: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                btnCreateBackup.setText("Create Local Backup");
+                                        ~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/CreateGoalActivity.java:120: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            btnCreate.setText("Creating...");
+                              ~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/CreateGoalActivity.java:140: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    btnCreate.setText("Create Goal");
+                                      ~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:169: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                    tvSummary.setText(text + "\n\n" + tvSummary.getText());
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:324: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        btnLog.setText("Logging...");
+                       ~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:336: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            btnLog.setText("Log This Month");
+                           ~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:348: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            btnLog.setText("Log This Month");
+                           ~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:377: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            btnLog.setText("Log This Month");
+                           ~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:392: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            btnLog.setText("Log This Month");
+                           ~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:421: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    btnLog.setText("Log This Month");
+                                   ~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalDetailActivity.java:444: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    btnLog.setText("Log This Month");
+                                   ~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalsAdapter.java:35: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        holder.tvTitle.setText(g.getName() + " • " + nf.format(g.getGoalCost()));
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalsAdapter.java:36: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        holder.tvSub.setText("Target: " + nf.format(g.getDownPaymentTarget()) + " | Monthly: " + nf.format(g.getMonthlyTarget()));
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalsAdapter.java:36: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        holder.tvSub.setText("Target: " + nf.format(g.getDownPaymentTarget()) + " | Monthly: " + nf.format(g.getMonthlyTarget()));
+                             ~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/java/com/example/financialgoalsimulator/GoalsAdapter.java:36: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        holder.tvSub.setText("Target: " + nf.format(g.getDownPaymentTarget()) + " | Monthly: " + nf.format(g.getMonthlyTarget()));
+                                                                                ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:64: Warning: Hardcoded string "Backup & Settings", should use @string resource [HardcodedText]
+                        android:text="Backup &amp; Settings"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:72: Warning: Hardcoded string "Protect your financial data and customize app settings", should use @string resource [HardcodedText]
+                        android:text="Protect your financial data and customize app settings"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:101: Warning: Hardcoded string "Backup Status", should use @string resource [HardcodedText]
+                        android:text="Backup Status"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:149: Warning: Hardcoded string "Local Backup", should use @string resource [HardcodedText]
+                        android:text="Local Backup"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:159: Warning: Hardcoded string "Create and restore backups stored locally on your device", should use @string resource [HardcodedText]
+                        android:text="Create and restore backups stored locally on your device"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:176: Warning: Hardcoded string "Create Backup", should use @string resource [HardcodedText]
+                            android:text="Create Backup"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:186: Warning: Hardcoded string "Restore", should use @string resource [HardcodedText]
+                            android:text="Restore"
+                            ~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:216: Warning: Hardcoded string "Data Management", should use @string resource [HardcodedText]
+                        android:text="Data Management"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:226: Warning: Hardcoded string "Export your data for sharing or import from other devices", should use @string resource [HardcodedText]
+                        android:text="Export your data for sharing or import from other devices"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:243: Warning: Hardcoded string "Export Data", should use @string resource [HardcodedText]
+                            android:text="Export Data"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:253: Warning: Hardcoded string "Import Data", should use @string resource [HardcodedText]
+                            android:text="Import Data"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:283: Warning: Hardcoded string "Cloud Sync (Coming Soon)", should use @string resource [HardcodedText]
+                        android:text="Cloud Sync (Coming Soon)"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:293: Warning: Hardcoded string "Sync your data across multiple devices using Google Drive or Firebase", should use @string resource [HardcodedText]
+                        android:text="Sync your data across multiple devices using Google Drive or Firebase"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:302: Warning: Hardcoded string "Learn More", should use @string resource [HardcodedText]
+                        android:text="Learn More"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml:330: Warning: Hardcoded string "App Information", should use @string resource [HardcodedText]
+                        android:text="App Information"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:64: Warning: Hardcoded string "Set Your Financial Goal", should use @string resource [HardcodedText]
+                        android:text="Set Your Financial Goal"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:72: Warning: Hardcoded string "Define your target and track your progress", should use @string resource [HardcodedText]
+                        android:text="Define your target and track your progress"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:86: Warning: Hardcoded string "Goal name", should use @string resource [HardcodedText]
+                android:hint="Goal name"
+                ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:103: Warning: Hardcoded string "Total goal cost", should use @string resource [HardcodedText]
+                android:hint="Total goal cost"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:121: Warning: Hardcoded string "Down payment target", should use @string resource [HardcodedText]
+                android:hint="Down payment target"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:139: Warning: Hardcoded string "Monthly saving capacity", should use @string resource [HardcodedText]
+                android:hint="Monthly saving capacity"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:157: Warning: Hardcoded string "Start date", should use @string resource [HardcodedText]
+                android:hint="Start date"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:196: Warning: Hardcoded string "Goal Preview", should use @string resource [HardcodedText]
+                        android:text="Goal Preview"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml:221: Warning: Hardcoded string "Create My Goal", should use @string resource [HardcodedText]
+                android:text="Create My Goal"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:64: Warning: Hardcoded string "Financial Dashboard", should use @string resource [HardcodedText]
+                        android:text="Financial Dashboard"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:72: Warning: Hardcoded string "Comprehensive financial insights and recommendations", should use @string resource [HardcodedText]
+                        android:text="Comprehensive financial insights and recommendations"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:101: Warning: Hardcoded string "Portfolio Summary", should use @string resource [HardcodedText]
+                        android:text="Portfolio Summary"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:139: Warning: Hardcoded string "Goals Overview", should use @string resource [HardcodedText]
+                        android:text="Goals Overview"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml:155: Warning: Hardcoded string "Monthly Progress Trend", should use @string resource [HardcodedText]
+                        android:text="Monthly Progress Trend"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:55: Warning: Hardcoded string "Goal Overview", should use @string resource [HardcodedText]
+                        android:text="Goal Overview"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:94: Warning: Hardcoded string "Progress Chart", should use @string resource [HardcodedText]
+                        android:text="Progress Chart"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:136: Warning: Hardcoded string "Advanced Financial Insights", should use @string resource [HardcodedText]
+                        android:text="Advanced Financial Insights"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:175: Warning: Hardcoded string "Log Monthly Progress", should use @string resource [HardcodedText]
+                        android:text="Log Monthly Progress"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:186: Warning: Hardcoded string "Amount saved this month", should use @string resource [HardcodedText]
+                        android:hint="Amount saved this month"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:204: Warning: Hardcoded string "Log This Month's Progress", should use @string resource [HardcodedText]
+                        android:text="Log This Month's Progress"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:231: Warning: Hardcoded string "Loan EMI Calculator", should use @string resource [HardcodedText]
+                        android:text="Loan EMI Calculator"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:242: Warning: Hardcoded string "Calculate loan options for the remaining amount after your down payment", should use @string resource [HardcodedText]
+                        android:text="Calculate loan options for the remaining amount after your down payment"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:250: Warning: Hardcoded string "Annual interest rate", should use @string resource [HardcodedText]
+                        android:hint="Annual interest rate"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:268: Warning: Hardcoded string "Maximum affordable EMI", should use @string resource [HardcodedText]
+                        android:hint="Maximum affordable EMI"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:286: Warning: Hardcoded string "Calculate EMI Options", should use @string resource [HardcodedText]
+                        android:text="Calculate EMI Options"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml:312: Warning: Hardcoded string "EMI Calculation Result", should use @string resource [HardcodedText]
+                                android:text="EMI Calculation Result"
+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_login.xml:9: Warning: Hardcoded string "Login", should use @string resource [HardcodedText]
+        android:text="Login" 
+        ~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_login.xml:17: Warning: Hardcoded string "Email", should use @string resource [HardcodedText]
+        android:hint="Email" 
+        ~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_login.xml:25: Warning: Hardcoded string "Password", should use @string resource [HardcodedText]
+        android:hint="Password" 
+        ~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_login.xml:41: Warning: Hardcoded string "Login", should use @string resource [HardcodedText]
+        android:text="Login" 
+        ~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_login.xml:48: Warning: Hardcoded string "Sign Up", should use @string resource [HardcodedText]
+        android:text="Sign Up" 
+        ~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:58: Warning: Hardcoded string "Welcome", should use @string resource [HardcodedText]
+                        android:text="Welcome"
+                        ~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:69: Warning: Hardcoded string "Track your financial goals and achieve your dreams", should use @string resource [HardcodedText]
+                        android:text="Track your financial goals and achieve your dreams"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:83: Warning: Hardcoded string "Your Goals", should use @string resource [HardcodedText]
+                android:text="Your Goals"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:118: Warning: Hardcoded string "No goals yet", should use @string resource [HardcodedText]
+                    android:text="No goals yet"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:127: Warning: Hardcoded string "Create your first financial goal to get started", should use @string resource [HardcodedText]
+                    android:text="Create your first financial goal to get started"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml:145: Warning: Hardcoded string "Create Goal", should use @string resource [HardcodedText]
+        android:text="Create Goal"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_signup.xml:9: Warning: Hardcoded string "Sign up", should use @string resource [HardcodedText]
+        android:text="Sign up" 
+        ~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_signup.xml:17: Warning: Hardcoded string "Display Name (optional)", should use @string resource [HardcodedText]
+        android:hint="Display Name (optional)" 
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_signup.xml:25: Warning: Hardcoded string "Email", should use @string resource [HardcodedText]
+        android:hint="Email" 
+        ~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_signup.xml:33: Warning: Hardcoded string "Password (minimum 6 characters)", should use @string resource [HardcodedText]
+        android:hint="Password (minimum 6 characters)" 
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_signup.xml:49: Warning: Hardcoded string "Create Account", should use @string resource [HardcodedText]
+        android:text="Create Account" 
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/menu/main_menu.xml:8: Warning: Hardcoded string "Financial Dashboard", should use @string resource [HardcodedText]
+        android:title="Financial Dashboard"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/menu/main_menu.xml:14: Warning: Hardcoded string "Backup & Settings", should use @string resource [HardcodedText]
+        android:title="Backup &amp; Settings"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/menu/main_menu.xml:20: Warning: Hardcoded string "Profile", should use @string resource [HardcodedText]
+        android:title="Profile"
+        ~~~~~~~~~~~~~~~~~~~~~~~
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/menu/main_menu.xml:26: Warning: Hardcoded string "Logout", should use @string resource [HardcodedText]
+        android:title="Logout"
+        ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/AndroidManifest.xml: Warning: The project references RTL attributes, but does not explicitly enable or disable RTL support with android:supportsRtl in the manifest [RtlEnabled]
+
+   Explanation for issues of type "RtlEnabled":
+   To enable right-to-left support, when running on API 17 and higher, you
+   must set the android:supportsRtl attribute in the manifest <application>
+   element.
+
+   If you have started adding RTL attributes, but have not yet finished the
+   migration, you can set the attribute to false to satisfy this lint check.
+
+0 errors, 168 warnings

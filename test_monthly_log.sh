@@ -1,0 +1,32 @@
+#!/bin/bash
+
+# Firebase Monthly Log Test Script
+echo "🔍 Testing Monthly Log Functionality on Emulator..."
+echo "📱 Please perform these steps on the emulator:"
+echo ""
+echo "1. ✅ Open the Financial Goals app"
+echo "2. ✅ Login with your Firebase account"
+echo "3. ✅ Navigate to any existing goal (or create a new one)"
+echo "4. ✅ Enter an amount (e.g., 1000) in the monthly log field"
+echo "5. ✅ Click 'Log This Month' button"
+echo "6. ✅ Observe what happens (success or timeout)"
+echo ""
+echo "📋 Expected behaviors:"
+echo "  - Success: Toast 'Monthly progress logged successfully!'"
+echo "  - Network issue: Toast 'No internet connection...'"
+echo "  - Timeout: Toast 'Operation timed out...'"
+echo ""
+echo "🔧 While testing, monitor for these common issues:"
+echo "  - Button gets stuck showing 'Logging...'"
+echo "  - Long delay (10+ seconds) before response"
+echo "  - Specific error messages"
+echo ""
+echo "📊 After testing, check Firebase Console:"
+echo "  - Firebase Console → Firestore Database → Data"  
+echo "  - Look for 'monthlyLogs' collection"
+echo "  - Check if new document was created"
+echo ""
+echo "Press Enter when ready to continue testing..."
+read
+
+echo "🚀 Now let's check the Firebase connection status..."

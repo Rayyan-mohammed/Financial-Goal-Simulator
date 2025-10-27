@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69714855469",
+    "project_id": "finsim-89deb",
+    "storage_bucket": "finsim-89deb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69714855469:android:bfc57e4b256bb7257a1aa4",
+        "android_client_info": {
+          "package_name": "com.example.financialgoalsimulator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGQxPKL_01C-x5Pv3vTqFZMUxc1TUzdbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

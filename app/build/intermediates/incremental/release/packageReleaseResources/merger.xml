@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3" xmlns:ns1="http://schemas.android.com/tools"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res"><file path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values-night/styles.xml" qualifiers="night-v8"><style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_on_primary_container</item>
+        
+        
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_on_secondary_container</item>
+        
+        
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_on_surface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_on_surface_variant</item>
+        
+        
+        <item name="android:colorBackground">@color/md_theme_background</item>
+        <item name="colorOnBackground">@color/md_theme_on_background</item>
+        
+        
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorOnError">@color/md_theme_on_error</item>
+        <item name="colorErrorContainer">@color/md_theme_error_container</item>
+        <item name="colorOnErrorContainer">@color/md_theme_on_error_container</item>
+        
+        
+        <item name="colorOutline">@color/md_theme_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_outline_variant</item>
+        
+        
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        
+        
+        <item name="android:textColor">@color/md_theme_on_surface</item>
+        <item name="android:textColorPrimary">@color/md_theme_on_surface</item>
+        <item name="android:textColorSecondary">@color/md_theme_on_surface_variant</item>
+    </style></file><file path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values-night/colors.xml" qualifiers="night-v8"><color name="md_theme_primary">#9FC4FF</color><color name="md_theme_on_primary">#003258</color><color name="md_theme_primary_container">#004A7C</color><color name="md_theme_on_primary_container">#D1E4FF</color><color name="md_theme_secondary">#BBC7DB</color><color name="md_theme_on_secondary">#253140</color><color name="md_theme_secondary_container">#3B4858</color><color name="md_theme_on_secondary_container">#D7E3F7</color><color name="md_theme_tertiary">#D6BBEC</color><color name="md_theme_on_tertiary">#3A2948</color><color name="md_theme_tertiary_container">#513F5F</color><color name="md_theme_on_tertiary_container">#F2DAFF</color><color name="md_theme_error">#FFB4AB</color><color name="md_theme_on_error">#690005</color><color name="md_theme_error_container">#93000A</color><color name="md_theme_on_error_container">#FFDAD6</color><color name="md_theme_background">#101418</color><color name="md_theme_on_background">#E2E2E5</color><color name="md_theme_surface">#101418</color><color name="md_theme_on_surface">#E2E2E5</color><color name="md_theme_surface_variant">#43474E</color><color name="md_theme_on_surface_variant">#C3C7CF</color><color name="md_theme_outline">#8D9199</color><color name="md_theme_outline_variant">#43474E</color><color name="success_green">#81C784</color><color name="success_green_container">#2E7D32</color><color name="warning_orange">#FFB74D</color><color name="warning_orange_container">#E65100</color></file><file name="main_menu" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/menu/main_menu.xml" qualifiers="" type="menu"/><file name="activity_login" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_login.xml" qualifiers="" type="layout"/><file name="activity_signup" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_signup.xml" qualifiers="" type="layout"/><file name="activity_create_goal" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_create_goal.xml" qualifiers="" type="layout"/><file name="activity_financial_dashboard" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_financial_dashboard.xml" qualifiers="" type="layout"/><file name="activity_backup_settings" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_backup_settings.xml" qualifiers="" type="layout"/><file name="activity_goal_detail" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_goal_detail.xml" qualifiers="" type="layout"/><file name="item_goal" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/item_goal.xml" qualifiers="" type="layout"/><file name="activity_main" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/layout/activity_main.xml" qualifiers="" type="layout"/><file name="ic_launcher_round" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xhdpi/ic_launcher.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="ic_launcher" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-mdpi/ic_launcher.png" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-mdpi/ic_launcher_round.png" qualifiers="mdpi-v4" type="mipmap"/><file path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values-night-v23/styles.xml" qualifiers="night-v23"><style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_on_primary_container</item>
+        
+        
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_on_secondary_container</item>
+        
+        
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_on_surface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_on_surface_variant</item>
+        
+        
+        <item name="android:colorBackground">@color/md_theme_background</item>
+        <item name="colorOnBackground">@color/md_theme_on_background</item>
+        
+        
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorOnError">@color/md_theme_on_error</item>
+        <item name="colorErrorContainer">@color/md_theme_error_container</item>
+        <item name="colorOnErrorContainer">@color/md_theme_on_error_container</item>
+        
+        
+        <item name="colorOutline">@color/md_theme_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_outline_variant</item>
+        
+        
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        
+        <item name="android:textColor">@color/md_theme_on_surface</item>
+        <item name="android:textColorPrimary">@color/md_theme_on_surface</item>
+        <item name="android:textColorSecondary">@color/md_theme_on_surface_variant</item>
+    </style></file><file name="ic_backup_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_backup_24.xml" qualifiers="" type="drawable"/><file name="ic_goal_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_goal_24.xml" qualifiers="" type="drawable"/><file name="ic_phone_android_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_phone_android_24.xml" qualifiers="" type="drawable"/><file name="ic_preview_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_preview_24.xml" qualifiers="" type="drawable"/><file name="ic_arrow_back_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_arrow_back_24.xml" qualifiers="" type="drawable"/><file name="ic_restore_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_restore_24.xml" qualifiers="" type="drawable"/><file name="ic_currency_rupee_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_currency_rupee_24.xml" qualifiers="" type="drawable"/><file name="ic_pie_chart_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_pie_chart_24.xml" qualifiers="" type="drawable"/><file name="ic_chart_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_chart_24.xml" qualifiers="" type="drawable"/><file name="ic_cloud_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_cloud_24.xml" qualifiers="" type="drawable"/><file name="ic_info_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_info_24.xml" qualifiers="" type="drawable"/><file name="ic_add_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_add_24.xml" qualifiers="" type="drawable"/><file name="ic_trending_up_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_trending_up_24.xml" qualifiers="" type="drawable"/><file name="ic_person_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_person_24.xml" qualifiers="" type="drawable"/><file name="ic_analytics_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_analytics_24.xml" qualifiers="" type="drawable"/><file name="ic_launcher_background" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_launcher_background.xml" qualifiers="" type="drawable"/><file name="ic_percent_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_percent_24.xml" qualifiers="" type="drawable"/><file name="ic_savings_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_savings_24.xml" qualifiers="" type="drawable"/><file name="ic_date_range_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_date_range_24.xml" qualifiers="" type="drawable"/><file name="ic_upload_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_upload_24.xml" qualifiers="" type="drawable"/><file name="ic_calendar_month_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_calendar_month_24.xml" qualifiers="" type="drawable"/><file name="ic_check_circle_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_check_circle_24.xml" qualifiers="" type="drawable"/><file name="ic_import_export_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_import_export_24.xml" qualifiers="" type="drawable"/><file name="ic_launcher_foreground" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_launcher_foreground.xml" qualifiers="" type="drawable"/><file name="ic_check_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_check_24.xml" qualifiers="" type="drawable"/><file name="ic_logout_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_logout_24.xml" qualifiers="" type="drawable"/><file name="ic_calculate_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_calculate_24.xml" qualifiers="" type="drawable"/><file name="ic_download_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_download_24.xml" qualifiers="" type="drawable"/><file name="ic_launcher_legacy" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_launcher_legacy.xml" qualifiers="" type="drawable"/><file name="ic_dashboard_24" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/drawable/ic_dashboard_24.xml" qualifiers="" type="drawable"/><file name="ic_launcher" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-hdpi/ic_launcher.png" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/mipmap-hdpi/ic_launcher_round.png" qualifiers="hdpi-v4" type="mipmap"/><file path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values/styles.xml" qualifiers=""><style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_on_primary_container</item>
+        
+        
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_on_secondary_container</item>
+        
+        
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_on_surface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_on_surface_variant</item>
+        
+        
+        <item name="android:colorBackground">@color/md_theme_background</item>
+        <item name="colorOnBackground">@color/md_theme_on_background</item>
+        
+        
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorOnError">@color/md_theme_on_error</item>
+        <item name="colorErrorContainer">@color/md_theme_error_container</item>
+        <item name="colorOnErrorContainer">@color/md_theme_on_error_container</item>
+        
+        
+        <item name="colorOutline">@color/md_theme_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_outline_variant</item>
+        
+        
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style></file><file path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values/strings.xml" qualifiers=""><string name="app_name">Financial Goal Simulator</string></file><file path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values/colors.xml" qualifiers=""><color name="md_theme_primary">#1976D2</color><color name="md_theme_on_primary">#FFFFFF</color><color name="md_theme_primary_container">#D1E4FF</color><color name="md_theme_on_primary_container">#001D36</color><color name="md_theme_secondary">#535F70</color><color name="md_theme_on_secondary">#FFFFFF</color><color name="md_theme_secondary_container">#D7E3F7</color><color name="md_theme_on_secondary_container">#101C2B</color><color name="md_theme_tertiary">#6B5778</color><color name="md_theme_on_tertiary">#FFFFFF</color><color name="md_theme_tertiary_container">#F2DAFF</color><color name="md_theme_on_tertiary_container">#251431</color><color name="md_theme_error">#BA1A1A</color><color name="md_theme_on_error">#FFFFFF</color><color name="md_theme_error_container">#FFDAD6</color><color name="md_theme_on_error_container">#410002</color><color name="md_theme_background">#FDFCFF</color><color name="md_theme_on_background">#1A1C1E</color><color name="md_theme_surface">#FDFCFF</color><color name="md_theme_on_surface">#1A1C1E</color><color name="md_theme_surface_variant">#DFE2EB</color><color name="md_theme_on_surface_variant">#43474E</color><color name="md_theme_outline">#73777F</color><color name="md_theme_outline_variant">#C3C7CF</color><color name="success_green">#4CAF50</color><color name="success_green_container">#E8F5E8</color><color name="warning_orange">#FF9800</color><color name="warning_orange_container">#FFF3E0</color></file><file path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/main/res/values-v23/styles.xml" qualifiers="v23"><style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_on_primary_container</item>
+        
+        
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_on_secondary_container</item>
+        
+        
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_on_surface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_on_surface_variant</item>
+        
+        
+        <item name="android:colorBackground">@color/md_theme_background</item>
+        <item name="colorOnBackground">@color/md_theme_on_background</item>
+        
+        
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorOnError">@color/md_theme_on_error</item>
+        <item name="colorErrorContainer">@color/md_theme_error_container</item>
+        <item name="colorOnErrorContainer">@color/md_theme_on_error_container</item>
+        
+        
+        <item name="colorOutline">@color/md_theme_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_outline_variant</item>
+        
+        
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        
+        <item name="android:textColor">@color/md_theme_on_surface</item>
+        <item name="android:textColorPrimary">@color/md_theme_on_surface</item>
+        <item name="android:textColorSecondary">@color/md_theme_on_surface_variant</item>
+    </style></file></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="release$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/release/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="release" generated-set="release$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/src/release/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/build/generated/res/resValues/release"/><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/build/generated/res/processReleaseGoogleServices"/><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/build/generated/crashlytics/res/release"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/build/generated/res/resValues/release"/><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/build/generated/res/processReleaseGoogleServices"><file path="/home/zeeshan/AndroidStudioProjects/fin3/app/build/generated/res/processReleaseGoogleServices/values/values.xml" qualifiers=""><string name="gcm_defaultSenderId" translatable="false">69714855469</string><string name="google_api_key" translatable="false">AIzaSyCGQxPKL_01C-x5Pv3vTqFZMUxc1TUzdbw</string><string name="google_app_id" translatable="false">1:69714855469:android:bfc57e4b256bb7257a1aa4</string><string name="google_crash_reporting_api_key" translatable="false">AIzaSyCGQxPKL_01C-x5Pv3vTqFZMUxc1TUzdbw</string><string name="google_storage_bucket" translatable="false">finsim-89deb.firebasestorage.app</string><string name="project_id" translatable="false">finsim-89deb</string></file></source><source path="/home/zeeshan/AndroidStudioProjects/fin3/app/build/generated/crashlytics/res/release"><file path="/home/zeeshan/AndroidStudioProjects/fin3/app/build/generated/crashlytics/res/release/values/com_google_firebase_crashlytics_mappingfileid.xml" qualifiers=""><string name="com.google.firebase.crashlytics.mapping_file_id" ns1:ignore="UnusedResources,TypographyDashes" translatable="false">00000000000000000000000000000000</string></file></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="res-processReleaseGoogleServices$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"/><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="res-processReleaseGoogleServices" generated-set="res-processReleaseGoogleServices$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"/><mergedItems/></merger>

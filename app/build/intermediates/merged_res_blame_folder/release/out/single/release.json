@@ -1,0 +1,230 @@
+[
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_check_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_check_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_date_range_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_date_range_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_import_export_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_import_export_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_chart_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_chart_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_goal_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_goal_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable-xhdpi_ic_launcher_background.png.flat",
+        "source": "com.example.financialgoalsimulator.app-pngs-48:/drawable-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable-mdpi_ic_launcher_background.png.flat",
+        "source": "com.example.financialgoalsimulator.app-pngs-48:/drawable-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_calculate_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_calculate_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_check_circle_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_check_circle_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_restore_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_restore_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/layout_activity_signup.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "com.example.financialgoalsimulator.app-pngs-48:/drawable-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_calendar_month_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_calendar_month_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/layout_activity_financial_dashboard.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/layout/activity_financial_dashboard.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_arrow_back_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_arrow_back_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_analytics_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_analytics_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/layout_activity_main.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/layout_activity_create_goal.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/layout/activity_create_goal.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_logout_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_logout_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/menu_main_menu.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_trending_up_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_trending_up_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_preview_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_preview_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_pie_chart_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_pie_chart_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/layout_item_goal.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/layout/item_goal.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/layout_activity_login.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_cloud_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_cloud_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_dashboard_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_dashboard_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_launcher_legacy.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_launcher_legacy.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_savings_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_savings_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_info_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_info_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable-anydpi-v24_ic_launcher_background.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-pngs-48:/drawable-anydpi-v24/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable-xxhdpi_ic_launcher_background.png.flat",
+        "source": "com.example.financialgoalsimulator.app-pngs-48:/drawable-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable-hdpi_ic_launcher_background.png.flat",
+        "source": "com.example.financialgoalsimulator.app-pngs-48:/drawable-hdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_add_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_add_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_percent_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_percent_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_backup_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_backup_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/layout_activity_backup_settings.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/layout/activity_backup_settings.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_phone_android_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_phone_android_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/layout_activity_goal_detail.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/layout/activity_goal_detail.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_download_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_download_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_currency_rupee_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_currency_rupee_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_person_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_person_24.xml"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable-ldpi_ic_launcher_background.png.flat",
+        "source": "com.example.financialgoalsimulator.app-pngs-48:/drawable-ldpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.financialgoalsimulator.app-merged_res-53:/drawable_ic_upload_24.xml.flat",
+        "source": "com.example.financialgoalsimulator.app-main-54:/drawable/ic_upload_24.xml"
+    }
+]
